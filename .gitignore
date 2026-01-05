@@ -1,0 +1,96 @@
+# MonoGame/.NET Core .gitignore
+
+## MonoGame специфичное
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.docstates
+_ReSharper*/
+*.resharper
+[Tt]humbs.db
+*.log
+*.tlog
+*.ilk
+*.pdb
+*.db
+*.opendb
+*.VC.db
+*.meta
+.vs/
+
+## Скомпилированные файлы
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.dylib
+
+## Пакеты
+packages/
+*.nupkg
+.nuget/
+NuGet.exe
+
+## Резервные копии и временные файлы
+*~
+*.swp
+*.swo
+*.*~
+*.bak
+*.tmp
+
+## Результаты сборки
+build/
+dist/
+out/
+Release/
+Debug/
+x64/
+x86/
+
+## Файлы Unity (если будете использовать ассеты)
+Library/
+Temp/
+Build/
+
+## Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+## Файлы проекта Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+## Rider
+.idea/
+*.sln.iml
+
+## Visual Studio Code
+.vscode/
+
+## Контент игры (НЕ ИГНОРИРОВАТЬ исходники, только скомпилированное)
+Content/bin/
+Content/obj/
+*.xnb
+
+## Логи и отчеты
+*.log
+error.log
+*.pid
+*.seed
+*.pid.lock
+coverage/
+test-results/
+TestResult.xml
+
+## Системные файлы
+ehthumbs.db
+Desktop.ini
+
+## Файлы проектов
+*.csproj.user
